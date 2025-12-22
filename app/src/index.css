@@ -1,0 +1,15 @@
+:root {
+  font-family: 'Space Grotesk', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #050915;
+}
+
+* {
+  box-sizing: border-box;
+}
